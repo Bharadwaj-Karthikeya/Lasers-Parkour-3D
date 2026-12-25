@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: ff6ac748946f6624e8a49947c04e9ba5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - mainMenuMusic: {instanceID: 0}
+  - gameplayMusic: {instanceID: 0}
+  - labAmbienceLoop: {instanceID: 0}
+  - footstepSfx: {instanceID: 0}
+  - jumpSfx: {instanceID: 0}
+  - landSfx: {instanceID: 0}
+  - pickupComponentSfx: {fileID: 8300000, guid: 1964778931904d94eb3aab30ad20fe97, type: 3}
+  - placeComponentSfx: {fileID: 8300000, guid: 529c7eac872724c4c898f115f352f0bc, type: 3}
+  - rotateComponentSfx: {fileID: 8300000, guid: bb75bc23a9bd03c4e967d498d112d86d, type: 3}
+  - prismSplitSfx: {fileID: 8300000, guid: 393844b7ac8cfc24f926d7f53e64ac54, type: 3}
+  - portalTeleportSfx: {instanceID: 0}
+  - laserHumLoop: {fileID: 8300000, guid: c470c9171e91ced41937bd46ae7a844e, type: 3}
+  - plantChargingLoop: {fileID: 8300000, guid: 2097cbabba6f1f441a483ef055202577, type: 3}
+  - plantActivatedSfx: {instanceID: 0}
+  - levelCompleteSfx: {instanceID: 0}
+  - uvRadiationLoop: {instanceID: 0}
+  - xrRadiationLoop: {instanceID: 0}
+  - radiationDeathSfx: {instanceID: 0}
+  - uiClickSfx: {instanceID: 0}
+  - uiHoverSfx: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

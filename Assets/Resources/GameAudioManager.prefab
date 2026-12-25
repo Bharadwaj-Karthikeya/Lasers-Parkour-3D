@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7738378629326219783
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9209866936058659624}
+  - component: {fileID: 8806812916271656573}
+  m_Layer: 0
+  m_Name: GameAudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9209866936058659624
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7738378629326219783}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8806812916271656573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7738378629326219783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff6ac748946f6624e8a49947c04e9ba5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useSynthesizedFallbackIfMissing: 1
+  mainMenuMusic: {fileID: 8300000, guid: 0ec349e3a19e93e44a580afbd868992e, type: 3}
+  gameplayMusic: {fileID: 8300000, guid: 35956d334db4a6d42aad5d133927bfe7, type: 3}
+  labAmbienceLoop: {fileID: 8300000, guid: 2e63eb2adab54b54aa47d41d2377dd85, type: 3}
+  footstepSfx: {fileID: 8300000, guid: 1a484602d7661964495aafcf398c46ec, type: 3}
+  jumpSfx: {fileID: 8300000, guid: d814f0e3b15c22945a197e63a466fd50, type: 3}
+  landSfx: {fileID: 8300000, guid: d814f0e3b15c22945a197e63a466fd50, type: 3}
+  pickupComponentSfx: {fileID: 8300000, guid: 1964778931904d94eb3aab30ad20fe97, type: 3}
+  placeComponentSfx: {fileID: 8300000, guid: 393844b7ac8cfc24f926d7f53e64ac54, type: 3}
+  rotateComponentSfx: {fileID: 8300000, guid: 529c7eac872724c4c898f115f352f0bc, type: 3}
+  prismSplitSfx: {fileID: 8300000, guid: 393844b7ac8cfc24f926d7f53e64ac54, type: 3}
+  portalTeleportSfx: {fileID: 0}
+  laserHumLoop: {fileID: 8300000, guid: 2097cbabba6f1f441a483ef055202577, type: 3}
+  plantChargingLoop: {fileID: 8300000, guid: 2097cbabba6f1f441a483ef055202577, type: 3}
+  plantActivatedSfx: {fileID: 8300000, guid: bb75bc23a9bd03c4e967d498d112d86d, type: 3}
+  levelCompleteSfx: {fileID: 8300000, guid: 5f3f29d08724dce49a1b2ff8e5f3588b, type: 3}
+  uvRadiationLoop: {fileID: 8300000, guid: 91ee9b36dba9f0244a36c2196c04fd5c, type: 3}
+  xrRadiationLoop: {fileID: 8300000, guid: f7923837dc6e6db4997a51e3d46847fa, type: 3}
+  radiationDeathSfx: {fileID: 8300000, guid: 57294399de38e2f48b0b84d81dcee7d5, type: 3}
+  uiClickSfx: {fileID: 8300000, guid: d40cd8b4c704d934aaf0bba4cb758e69, type: 3}
+  uiHoverSfx: {fileID: 8300000, guid: d4a454a561d0ba848a1072f235114ea6, type: 3}
+  musicVolume: 0.3
+  ambienceVolume: 0.22
+  sfxVolume: 0.5
